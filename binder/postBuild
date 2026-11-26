@@ -1,3 +1,2 @@
 #!/bin/sh
 jupyter nbextension enable python-markdown/main
-jupyter-nbextension enable nglview --py --sys-prefix

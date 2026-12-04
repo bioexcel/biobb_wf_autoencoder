@@ -17,12 +17,7 @@ dependencies:
   - molviewspec>=1.8
   - requests
   - matplotlib
-  # biobb_pytorch 5.4.0 imports mlcolvar, which its bioconda package does not install and
-  # which is only on PyPI. Its other requirements come from conda, so pip adds mlcolvar alone
-  # (it would otherwise pull PyPI's torch over conda's pytorch)
+  # mlcolvar's requirements (it is installed by binder/postBuild, see there)
   - scikit-learn<1.8
-  - pydantic<2
   - kdepy
   - pip
-  - pip:
-      - mlcolvar==1.3.0
